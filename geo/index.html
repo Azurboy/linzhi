@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#f5f1e6">
+ <title>扎木地质一队 · 七十年代的队部与山野</title>
+ <script>// Restoring a radio link on mobile can cancel several parallel image downloads.
+document.addEventListener('error', event => {
+ const el=event.target
+ if(!(el instanceof HTMLImageElement) || !el.isConnected) return
+ const url=new URL(el.src,location.href)
+ if(url.origin!==location.origin || !url.pathname.startsWith('/linzhi/art/'))return
+ const attempt=Number(url.searchParams.get('retry')||0)
+ if(attempt>=2)return
+ const prev=el.src
+ setTimeout(()=>{
+   if(!el.isConnected||el.src!==prev||el.naturalWidth)return
+   url.searchParams.set('retry',attempt+1)
+   el.src=url.href
+ },attempt?1750:380)
+},true)
+</script><link rel="icon" href="/linzhi/mark.svg" type="image/svg+xml"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="/linzhi/art/geo-cec75ef24d.css">
+</head>
+<body>
+<header><a href="/linzhi/" class="back-home" title="返回林芝旧景" aria-label="返回林芝旧景"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M10 5 3 12l7 7M4 12h17"/></svg></a>
+ <div class="mark">
+  <svg viewBox="0 0 52 52" width="49" height="49" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true">
+   <circle cx="26" cy="26" r="23.2"/><circle cx="33.7" cy="14" r="3.3" fill="#b3603b" stroke="none"/>
+   <path d="M4 31 13 20 17 23 24.5 12 34 26 38 21 48 32M10 36 20 25 22 28 24 23 26 24 29 20M34 26 31 30 35 29 39 32M8 34C21 37 29 26 44 37M11 39C22 41 30 31 41 40M17 44C21 45 28 37 37 44"/>
+  </svg>
+  <div><b>扎木地质一队</b><small>西藏 · 波密 <i></i> 一九七〇年代</small></div>
+ </div>
+ <nav aria-label="场景"><button data-visit="0">队部与扎木</button><button data-visit="7">资料室</button><button data-visit="10">野外营地</button><button data-visit="14">实验室</button></nav>
+ <div class="tools"><button id="archive" class="book"><i data-ico="book"></i>史料簿</button><button id="help" class="sq" title="操作说明" aria-label="操作说明"><i data-ico="help"></i></button></div>
+</header>
+<main>
+ <div id="view" tabindex="0" aria-label="三维场景，拖动旋转，滚轮缩放"><img id="still" alt="模型视图"><canvas id="web"></canvas></div>
+ <div class="shade"></div>
+ <div id="badge"><span></span><b>场景推演</b><i></i><em>三维漫游</em></div>
+ <div id="rail">
+  <button data-op="walk" id="walk" aria-label="切换步行" title="切换步行"><i data-ico="walk"></i><small>步行</small></button>
+  <div class="zoom"><button data-op="near" title="拉近" aria-label="拉近"><i data-ico="plus"></i></button><button data-op="far" title="拉远" aria-label="拉远"><i data-ico="minus"></i></button></div>
+  <button data-op="reset" title="复位视角" aria-label="复位视角"><i data-ico="reset"></i></button>
+  <button id="clear" title="隐藏界面 (H)" aria-label="隐藏界面"><i data-ico="expand"></i></button>
+ </div>
+ <div id="readout" aria-live="polite">
+   <div id="count"></div>
+   <div class="headline"><h1 id="sceneTitle"></h1><button id="explain">看依据 <i data-ico="right"></i></button></div>
+   <p id="summary"></p>
+ </div>
+ <div id="pageNav"><button data-op="prev" aria-label="上一站"><i data-ico="left"></i></button><button data-op="next" aria-label="下一站"><i data-ico="right"></i></button></div>
+ <div id="pad" hidden><button data-key="w" aria-label="前进">↑</button><button data-key="a" aria-label="向左">←</button><button data-key="s" aria-label="后退">↓</button><button data-key="d" aria-label="向右">→</button></div>
+ <div id="status" role="status" hidden></div>
+ <button id="restore" title="显示界面" aria-label="显示界面"><i data-ico="shrink"></i></button>
+</main>
+<footer><div id="strip" aria-label="切换视角"></div><div class="hint"><div><i data-ico="drag"></i>拖动环视　<span>·</span>　滚轮缩放</div><div><i data-ico="keys"></i>W A S D　<span>·</span>　自由移动</div></div></footer>
+<dialog id="info"><div class="cap"><b>扎木地质一队</b><button data-op="close" class="sq" aria-label="关闭"><i data-ico="close"></i></button></div><div id="text"></div></dialog>
+<dialog id="photo"><button class="sq" data-op="hidePhoto" aria-label="关闭大图"><i data-ico="close"></i></button><img id="full" alt="扎木镇旧景"><p id="credit"></p></dialog>
+<script id="assets" type="application/json">{"0":"/linzhi/art/geo-0-dbfb3fc25a.webp","1":"/linzhi/art/geo-1-7c28ccab35.webp","2":"/linzhi/art/geo-2-a127bd7414.webp","3":"/linzhi/art/geo-3-0c18b28ee1.webp","4":"/linzhi/art/geo-4-f9ea41c3fb.webp","5":"/linzhi/art/geo-5-35bd1fd9fe.webp","6":"/linzhi/art/geo-6-e5af7a6396.webp","7":"/linzhi/art/geo-7-7ff2ece1a5.webp","8":"/linzhi/art/geo-8-f30a03804f.webp","9":"/linzhi/art/geo-9-370bf09277.webp","10":"/linzhi/art/geo-10-8b104304f9.webp","11":"/linzhi/art/geo-11-7c8306d6b4.webp","12":"/linzhi/art/geo-12-d572ddf5ad.webp","13":"/linzhi/art/geo-13-7ed46b9147.webp","14":"/linzhi/art/geo-14-006fe57510.webp","15":"/linzhi/art/geo-15-1acc397536.webp","16":"/linzhi/art/geo-16-aafd87949f.webp","pan":"/linzhi/art/geo-pan-181e3da757.jpg","street":"/linzhi/art/geo-street-8816cce338.jpg","thumb0":"/linzhi/art/geo-small-0-ed951ad109.webp","cover0":"/linzhi/art/geo-cover-d8ebbaef82.webp","thumb1":"/linzhi/art/geo-small-1-ea0e423cce.webp","thumb2":"/linzhi/art/geo-small-2-cee34fd178.webp","thumb3":"/linzhi/art/geo-small-3-4a27fcb591.webp","thumb4":"/linzhi/art/geo-small-4-381d645d5b.webp","thumb5":"/linzhi/art/geo-small-5-602ea46e4a.webp","thumb6":"/linzhi/art/geo-small-6-937d3cbcea.webp","thumb7":"/linzhi/art/geo-small-7-09659e31e8.webp","thumb8":"/linzhi/art/geo-small-8-1f5f31f618.webp","thumb9":"/linzhi/art/geo-small-9-f1dac9d06b.webp","thumb10":"/linzhi/art/geo-small-10-0cc8f227ba.webp","thumb11":"/linzhi/art/geo-small-11-b1277dff42.webp","thumb12":"/linzhi/art/geo-small-12-360e6745cc.webp","thumb13":"/linzhi/art/geo-small-13-32a06306ac.webp","thumb14":"/linzhi/art/geo-small-14-6deefe457e.webp","thumb15":"/linzhi/art/geo-small-15-89af8d3ebb.webp","thumb16":"/linzhi/art/geo-small-16-0269cff250.webp","v0":"/linzhi/art/geo-v0-f339fda0e5.webp","v1":"/linzhi/art/geo-v1-3a4aa2f133.webp","v2":"/linzhi/art/geo-v2-cc5f2eddc5.webp","v3":"/linzhi/art/geo-v3-2ffbd45420.webp","v4":"/linzhi/art/geo-v4-63a25847a3.webp","v5":"/linzhi/art/geo-v5-0b4103edb0.webp","v6":"/linzhi/art/geo-v6-a6c1f6c131.webp","v7":"/linzhi/art/geo-v7-23140d86e5.webp","v8":"/linzhi/art/geo-v8-0d6682af29.webp","v9":"/linzhi/art/geo-v9-70faa5f0f2.webp","v10":"/linzhi/art/geo-v10-f0b50a0461.webp","v11":"/linzhi/art/geo-v11-ec4b4e4f25.webp","v12":"/linzhi/art/geo-v12-bd9fad9bc5.webp","v13":"/linzhi/art/geo-v13-647b599f2a.webp","v14":"/linzhi/art/geo-v14-3712e6e14b.webp","v15":"/linzhi/art/geo-v15-7c5dcfcd17.webp","v16":"/linzhi/art/geo-v16-1c21eaf05d.webp"}</script>
+<script src="/linzhi/art/geo-59a8756806.js"></script>
+</body></html>

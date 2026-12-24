@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>林芝毛纺厂 · 比日山下的记忆</title>
+<script>// Restoring a radio link on mobile can cancel several parallel image downloads.
+document.addEventListener('error', event => {
+ const el=event.target
+ if(!(el instanceof HTMLImageElement) || !el.isConnected) return
+ const url=new URL(el.src,location.href)
+ if(url.origin!==location.origin || !url.pathname.startsWith('/linzhi/art/'))return
+ const attempt=Number(url.searchParams.get('retry')||0)
+ if(attempt>=2)return
+ const prev=el.src
+ setTimeout(()=>{
+   if(!el.isConnected||el.src!==prev||el.naturalWidth)return
+   url.searchParams.set('retry',attempt+1)
+   el.src=url.href
+ },attempt?1750:380)
+},true)
+</script><link rel="icon" href="/linzhi/mark.svg" type="image/svg+xml"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="/linzhi/art/mill-378aa672b0.css">
+</head>
+<body>
+<header><a href="/linzhi/" class="back-home" title="返回林芝旧景" aria-label="返回林芝旧景"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M10 5 3 12l7 7M4 12h17"/></svg></a>
+ <button class="brand" data-route="0" title="回到比日山">
+ <svg viewBox="0 0 54 46" fill="none" style="width:50px;height:46px"><path d="M2 23L15 14V22L28 13V21L41 12V39H2Z" fill="currentColor"/><path d="M45 4h3l1.5 35H44zM50.8 8h2l1 31h-3.5z" fill="currentColor"/><path d="M7 29H37M7 34H37" stroke="#faf6eb" stroke-width="2.5" stroke-dasharray="4 2.5"/><path d="M1 15Q7 10 13 11L23 2 36 9" stroke="currentColor" stroke-width="2"/></svg>
+ <span><b>林芝毛纺厂</b><em>LINZHI WOOLLEN MILL</em></span></button>
+ <span class="hed">西藏 · 八一镇<small>七十年代 · 推测复原</small></span>
+ <nav>
+ <button id="compare" data-action="compare"><i name="split"></i>老照对比</button>
+ <button id="atlas" data-action="gallery"><i name="album"></i>史料馆</button>
+
+ <button data-action="about" title="复原依据与操作说明"><i name="info"></i><span class="hideSm">复原依据</span></button>
+ </nav>
+</header>
+<main>
+ <section id="stage" aria-label="三维厂区。旋转可拖动，滚轮缩放，方向键移动。">
+ <img id="fallback" alt="三维模型的固定视角">
+ <div id="scene"></div>
+ <div class="shade"></div>
+ <div id="labels"></div>
+ <div class="actionbar">
+  <button class="glass" data-action="plan" id="planBtn"><i name="map"></i>方位图</button>
+  <button id="markers" class="glass" data-action="markers"><i name="pin"></i><span>地标</span></button>
+  <button id="walk" class="glass" data-action="walk"><i name="walk"></i><span>步行</span></button>
+  <button class="glass" data-action="full" title="全屏"><i name="full"></i></button>
+ </div>
+ <div class="tools">
+  <button title="放大" data-action="plus"><i name="plus"></i></button>
+  <button title="缩小" data-action="minus"><i name="minus"></i></button>
+  <button title="恢复视角" data-action="reset"><i name="reset"></i></button>
+ </div>
+ <div id="mini"></div>
+ <aside id="caption"></aside>
+ <div id="tray"></div>
+ <div id="direction"></div>
+ <div id="status" role="status"></div>
+ <div id="load">正在铺开河谷和厂房…</div>
+ </section>
+ <footer>
+  <div class="routeTitle"><b>厂区漫游</b><small>沿途九站</small></div>
+  <div id="strip"></div>
+  <div id="arrows"><button data-action="prev" title="上一站"><i name="back"></i></button><button data-action="next" title="下一站"><i name="next"></i></button></div>
+ </footer>
+</main>
+<dialog id="modal"></dialog>
+<div id="snack" role="status"></div>
+<script id="assets" type="application/json">{"bowl":"/linzhi/art/mill-bowl-9569a47230.jpg","col":"/linzhi/art/mill-col-003ea923d3.png","farm":"/linzhi/art/mill-farm-de882e505f.jpg","hill":"/linzhi/art/mill-hill-5f398990a5.jpg","housing":"/linzhi/art/mill-housing-b14f81adf4.jpg","label":"/linzhi/art/mill-label-a8be812d54.jpg","later":"/linzhi/art/mill-later-ad8628a2e2.jpg","line":"/linzhi/art/mill-line-fa5487915a.jpg","looms":"/linzhi/art/mill-looms-af17850a1e.jpg","meal":"/linzhi/art/mill-meal-b4f8dde9ca.jpg","move":"/linzhi/art/mill-move-39b63f4afa.png","nine":"/linzhi/art/mill-nine-a8d8aa4cdd.jpg","panda":"/linzhi/art/mill-panda-4d8f9e3e33.jpg","plan":"/linzhi/art/mill-plan-c70108d831.webp","room0":"/linzhi/art/mill-room0-e88ffb82ce.webp","thumbroom0":"/linzhi/art/mill-small-room0-b14270a42f.webp","room1":"/linzhi/art/mill-room1-777b5a1510.webp","thumbroom1":"/linzhi/art/mill-small-room1-65638c2277.webp","room2":"/linzhi/art/mill-room2-c9aa512370.webp","thumbroom2":"/linzhi/art/mill-small-room2-f7af458d87.webp","room3":"/linzhi/art/mill-room3-40851421b8.webp","thumbroom3":"/linzhi/art/mill-small-room3-563462fda3.webp","room4":"/linzhi/art/mill-room4-c7066244ed.webp","thumbroom4":"/linzhi/art/mill-small-room4-4060e39973.webp","s0":"/linzhi/art/mill-s0-008e5825cc.webp","thumbs0":"/linzhi/art/mill-small-s0-64a4bbb5c8.webp","s1":"/linzhi/art/mill-s1-824eefb854.webp","thumbs1":"/linzhi/art/mill-small-s1-57a76567df.webp","s2":"/linzhi/art/mill-s2-c55bafb720.webp","thumbs2":"/linzhi/art/mill-small-s2-0f0d48b3c4.webp","covers2":"/linzhi/art/mill-cover-0afa6269dd.webp","s3":"/linzhi/art/mill-s3-ce3155cdfd.webp","thumbs3":"/linzhi/art/mill-small-s3-6acef86ceb.webp","s4":"/linzhi/art/mill-s4-e5c736ece1.webp","thumbs4":"/linzhi/art/mill-small-s4-00d7b921cc.webp","s5":"/linzhi/art/mill-s5-08b4c91502.webp","thumbs5":"/linzhi/art/mill-small-s5-0c261f5e8e.webp","s6":"/linzhi/art/mill-s6-2b4a9fb377.webp","thumbs6":"/linzhi/art/mill-small-s6-daae57fb96.webp","s7":"/linzhi/art/mill-s7-7047f9c548.webp","thumbs7":"/linzhi/art/mill-small-s7-f64c1ac401.webp","s8":"/linzhi/art/mill-s8-7c8608565d.webp","thumbs8":"/linzhi/art/mill-small-s8-a0640e04ea.webp","s9":"/linzhi/art/mill-s9-abfbdc0a0b.webp","thumbs9":"/linzhi/art/mill-small-s9-76502290a9.webp","s10":"/linzhi/art/mill-s10-e92950a016.webp","thumbs10":"/linzhi/art/mill-small-s10-4a378bfdec.webp","s11":"/linzhi/art/mill-s11-937fd3edfe.webp","thumbs11":"/linzhi/art/mill-small-s11-b393961508.webp","s12":"/linzhi/art/mill-s12-38df5bb33e.webp","thumbs12":"/linzhi/art/mill-small-s12-64d084822d.webp","table1":"/linzhi/art/mill-table1-2a280b9fdb.webp","thumbtable1":"/linzhi/art/mill-small-table1-1d6ecd6df2.webp","table2":"/linzhi/art/mill-table2-fd09c1388b.webp","thumbtable2":"/linzhi/art/mill-small-table2-42a859edac.webp","table3":"/linzhi/art/mill-table3-4c6a3e307e.webp","thumbtable3":"/linzhi/art/mill-small-table3-5e8b2f3f9e.webp","tall1":"/linzhi/art/mill-tall1-d3e79db74c.webp","thumbtall1":"/linzhi/art/mill-small-tall1-98fc65c0e8.webp","tall2":"/linzhi/art/mill-tall2-1ebbca4e70.webp","thumbtall2":"/linzhi/art/mill-small-tall2-15c23abb38.webp","tall3":"/linzhi/art/mill-tall3-82aa5be9f4.webp","thumbtall3":"/linzhi/art/mill-small-tall3-afb754f8d8.webp","shift":"/linzhi/art/mill-shift-e0700433d6.jpg","shop":"/linzhi/art/mill-shop-1c09cfec66.jpg","spinner":"/linzhi/art/mill-spinner-e51e461a70.png","today":"/linzhi/art/mill-today-46fabc1fad.jpg","twin":"/linzhi/art/mill-twin-dd0a5c9996.jpg","view":"/linzhi/art/mill-view-82d6ef2a42.png","field":"/linzhi/art/mill-s10-e92950a016.webp","stage":"/linzhi/art/mill-s11-937fd3edfe.webp","baseball":"/linzhi/art/mill-s12-38df5bb33e.webp","poles":"/linzhi/art/mill-s1-824eefb854.webp"}</script>
+
+<script src="/linzhi/art/mill-632ed00713.js"></script>
+</body></html>
